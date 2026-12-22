@@ -10,13 +10,13 @@ const APP_FILES = [
   './index.html',
   './offline.html',
   './manifest.json',
-  './assets/css/app.css',
-  './assets/js/app.js',
-  './assets/js/db.js',
-  './assets/js/money.js',
-  './assets/js/seed.js',
-  './assets/icons/icon-192.png',
-  './assets/icons/icon-512.png',
+  './app.css',
+  './app.js',
+  './db.js',
+  './money.js',
+  './seed.js',
+  './icon-192.png',
+  './icon-512.png',
 ];
 
 self.addEventListener('install', (event) => {
